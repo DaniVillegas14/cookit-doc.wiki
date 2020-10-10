@@ -1,0 +1,12 @@
+# Casos de uso
+
+![DiagramaCasosDeUsoEntrega2](https://github.com/DaniVillegas14/cookit-doc/blob/master/entregas/entrega%202/DiagramaCasosDeUsoEntrega2.png)
+
+1. ## Un usuario agrega un comentario
+* Con esta funcionalidad el usuario podrá comentar una receta en particular.
+
+2. ## El usuario busca recetas por nombre
+* El usuario, a través del buscador, puede buscar recetas por nombre. 
+
+3. ## El usuario ve información detallada de una receta
+* El usuario selecciona una receta y puede ver sus detalles. 
