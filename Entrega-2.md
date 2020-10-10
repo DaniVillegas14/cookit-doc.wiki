@@ -8,4 +8,9 @@
 2. ## Un usuario podrá agregar recetas a favoritos
 * Con esta funcionalidad el usuario podrá agregar recetas a favoritos, desde la pantalla de Home.
 
+3- ## Un usuario podrá ver su perfil
+* Con esta funcionalidad el usuario puede acceder a sus datos, como el email, foto, etc
+* Ademas podrá visualizar sus recetas favoritas desde el perfil
+* También puede ver las recetas que el usuario haya publicado
+
 
