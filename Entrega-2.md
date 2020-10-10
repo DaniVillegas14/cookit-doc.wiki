@@ -5,5 +5,7 @@
 1. ## Un usuario comenta una receta
 * Con esta funcionalidad el usuario podrá comentar una receta en particular.
 
-2. ## El usuario podrá agregar recetas a favoritos
+2. ## Un usuario podrá agregar recetas a favoritos
 * Con esta funcionalidad el usuario podrá agregar recetas a favoritos, desde la pantalla de Home.
+
+
