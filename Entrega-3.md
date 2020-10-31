@@ -13,4 +13,4 @@
 * Con esta funcionalidad el usuario podrá borrar una receta que haya creado anteriormente.
 
 4. ## Un usuario podrá comentar una receta 
-* Con esta funcionalidad el usuario podrá comentar una receta desde la pagina de receta o la pagina de comentarios de una receta en particular.
+* Con esta funcionalidad el usuario podrá comentar una receta, desde la pagina de una receta en particular o desde la pagina de comentarios.
