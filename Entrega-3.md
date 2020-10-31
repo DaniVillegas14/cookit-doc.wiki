@@ -2,7 +2,7 @@
 
 ![DiagramaCasosDeUsoEntrega3](https://github.com/DaniVillegas14/cookit-doc/blob/master/entregas/entrega%203/DiagramaCasosDeUsoEntrega3.png)
 
-1. ## Un usuario se podrá podrá registrar
+1. ## Un usuario se podrá registrar
 * Con esta funcionalidad el usuario podrá crearse una cuenta en CookIt, desde la pagina de Register.
 * Se le pedirá información personal como: Email, Nombre, Apellido, Contraseña.
 
