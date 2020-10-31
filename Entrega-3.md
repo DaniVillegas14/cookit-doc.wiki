@@ -14,3 +14,12 @@
 
 4. ## Un usuario podrá comentar una receta 
 * Con esta funcionalidad el usuario podrá comentar una receta, desde la pagina de una receta en particular o desde la pagina de comentarios.
+
+5. ## Un usuario podrá seguir a otro usuario
+* Con esta funcionalidad el usuario podrá seguir a otro, y ver el registro en su perfil, tanto a quienes sigue como quienes lo siguen a el
+
+6. ## Un usuario podrá dejar de seguir a otro usuario
+* Con esta funcionalidad el usuario dejara de seguir a otro, puede hacerlo desde el perfil o desde una receta de ese usuario
+
+7. ## Ver recetas de mis seguidores
+* Con esta funcionalidad el usuario desde la vista home, podrá ver las recetas publicadas por los usuarios que sigue y en el orden de los mas recientes, a su vez las personas que lo sigan a el, verán sus publicaciones en esa pestaña
