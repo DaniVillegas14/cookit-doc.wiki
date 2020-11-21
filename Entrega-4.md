@@ -4,7 +4,7 @@
 
 1. ## Un usuario podrá editar su perfil
 * Con esta funcionalidad el usuario podrá editar su perfil. Podrá editar los siguientes campos:
-** Nombre
-** Apellido 
-** Imagen
-** Contraseña
+* Nombre
+* Apellido 
+* Imagen
+* Contraseña
