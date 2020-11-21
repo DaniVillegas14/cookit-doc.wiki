@@ -13,7 +13,7 @@
 *  Con esta funcionalidad el usuario podrá subir una imagen de una receta con formato jpg/png.
 
 3. ## Un usuario podrá borrar una receta
-*  Con esta funcionalidad el usuario podrá borrar una receta suya que haya sido creada anteriormente. Podrá borrar desde el home o del perfil del usuario.
+*  Con esta funcionalidad el usuario podrá borrar una receta suya que haya sido creada anteriormente. Podrá borrar desde el home o desde su perfil.
 
 
 
