@@ -15,5 +15,11 @@
 3. ## Un usuario podrá borrar una receta
 *  Con esta funcionalidad el usuario podrá borrar una receta suya que haya sido creada anteriormente. Podrá borrar desde el home o desde su perfil.
 
+4. ## Un usuario podrá editar una receta
+* Todos sus campos incluyendo una imagen nueva
+
+5. ## Un usuario podrá generar categorías en sus favoritos
+* Esto le permitirá al usuario administras sus recetas favoritas en distintas sub-categorías
+
 
 
